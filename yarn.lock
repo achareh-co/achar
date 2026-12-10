@@ -11,7 +11,7 @@ __metadata:
   dependencies:
     "@babel/types": "npm:8.0.4"
     "@eslint/js": "npm:10.0.1"
-    "@types/node": "npm:22.20.1"
+    "@types/node": "npm:22.20.8"
     "@vitest/coverage-v8": "npm:4.1.10"
     eslint: "npm:10.8.0"
     eslint-config-prettier: "npm:10.1.8"
@@ -982,12 +982,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:22.20.1":
-  version: 22.20.1
-  resolution: "@types/node@npm:22.20.1"
+"@types/node@npm:22.20.8":
+  version: 22.20.8
+  resolution: "@types/node@npm:22.20.8"
   dependencies:
     undici-types: "npm:~6.21.0"
-  checksum: 10c0/f2ba54d3d1fb92e1c57c78d32c3a17655b1e87363b707136f55c422b4838d4054901ce5d27f75bb0e5ecb7ebfee3804e0987822d22b473473008091857a09353
+  checksum: 10c0/c94ee38f2611decd5389bfadf8198e021957cb4ff42256636b78289fc8816b5d51e7e8b30df4f685d7a415b68358736e372ca9c17551eb62687ee5dce60ca6c1
   languageName: node
   linkType: hard
 
