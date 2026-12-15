@@ -9,7 +9,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@achareh/achar@workspace:."
   dependencies:
-    "@babel/types": "npm:8.0.4"
+    "@babel/types": "npm:8.1.8"
     "@eslint/js": "npm:10.0.1"
     "@types/node": "npm:22.20.1"
     "@vitest/coverage-v8": "npm:4.1.10"
@@ -47,10 +47,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-string-parser@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "@babel/helper-string-parser@npm:8.0.0"
-  checksum: 10c0/b2272a9eaa63a1bc9ce2673d580e69620fd79786f3e3cf1891f406801f8211810f194f2739fef920f01a97ae06ae465b2dfd238ab8037a3182d0869939ca9a5d
+"@babel/helper-string-parser@npm:^8.1.8":
+  version: 8.1.8
+  resolution: "@babel/helper-string-parser@npm:8.1.8"
+  checksum: 10c0/e68c4b17f7af25b91b17036741ffc9d1b31242ddfe0a3f1fbefb8cd9779cc3f31e026f1a8b3c2f8f3a7ec99e9a11e91c23356716494b54bf3a543be40b1dafa6
   languageName: node
   linkType: hard
 
@@ -61,10 +61,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-validator-identifier@npm:^8.0.4":
-  version: 8.0.4
-  resolution: "@babel/helper-validator-identifier@npm:8.0.4"
-  checksum: 10c0/9d3c639a42b70613016fda026487a3b8056df918cb40221a48ef666a3bd2574475e315ee509c552baef4bef55a627ee8ea530e9af5b376512ab248c37aeab336
+"@babel/helper-validator-identifier@npm:^8.1.8":
+  version: 8.1.8
+  resolution: "@babel/helper-validator-identifier@npm:8.1.8"
+  checksum: 10c0/5096d6cac884fcaa4988e3ab5189e6226236ecb752a33af0249f129254696c07b7888408750b7ae2a1820378af9143fabfb2e0fa570e1a02f46a608da851b18c
   languageName: node
   linkType: hard
 
@@ -79,13 +79,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/types@npm:8.0.4":
-  version: 8.0.4
-  resolution: "@babel/types@npm:8.0.4"
+"@babel/types@npm:8.1.8":
+  version: 8.1.8
+  resolution: "@babel/types@npm:8.1.8"
   dependencies:
-    "@babel/helper-string-parser": "npm:^8.0.0"
-    "@babel/helper-validator-identifier": "npm:^8.0.4"
-  checksum: 10c0/c1549372b5544a797c9dd3cfba27c17e0c986cfadb1c4a99246743073e3be99c7c671572326be1739b313a2194e3bfe5a74b1bd213d80c4bbc2c520c8cb4ff1f
+    "@babel/helper-string-parser": "npm:^8.1.8"
+    "@babel/helper-validator-identifier": "npm:^8.1.8"
+  checksum: 10c0/c57bc6683fadbf6d5d19ce7a65ca879ae12221bbcd780c61599e951f20639913ba636e0651b0f5635bb0a97da27f3360748ac6bfc07d82f1ef0d2ffee91a1935
   languageName: node
   linkType: hard
 
